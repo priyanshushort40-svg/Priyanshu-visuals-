@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>PRIYANSHU VISUALS | Photography &amp; Video Production</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#040406;--ink:#f4f5f9;--mute:#a3a9b8;--red:#ff3b4d;--blue:#4d8dff;--line:#1d2030;--soft:#0e1018;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:radial-gradient(70% 45% at 12% 0%,rgba(31,107,255,.20),transparent 70%),radial-gradient(55% 40% at 92% 8%,rgba(225,29,46,.16),transparent 70%),radial-gradient(60% 35% at 50% 100%,rgba(31,107,255,.10),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif}
+.glow-r{color:var(--red);text-shadow:0 0 10px rgba(225,29,46,.45),0 0 26px rgba(225,29,46,.25)}
+.glow-b{color:var(--blue);text-shadow:0 0 10px rgba(31,107,255,.45),0 0 26px rgba(31,107,255,.25)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(4,4,6,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 5%;flex-wrap:wrap}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:.16em;font-size:17px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{background:none;border:0;font:500 13px Inter,sans-serif;color:var(--mute);padding:8px 12px;border-radius:999px;cursor:pointer}
+nav button.on{color:var(--blue);text-shadow:0 0 10px rgba(31,107,255,.4);background:var(--soft)}
+.view{display:none;max-width:1100px;margin:0 auto;padding:0 5% 64px}
+.view.on{display:block}
+.hero{text-align:center;padding:30px 0 4px}
+.hero + section{padding-top:8px}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-size:clamp(34px,8vw,66px);line-height:1.08;margin:14px 0}
+.hero p{max-width:620px;margin:0 auto 18px;color:var(--mute);font-size:17px}
+.btn{display:inline-block;background:var(--ink);color:#000;border:0;padding:14px 28px;border-radius:999px;font:600 14px Inter,sans-serif;letter-spacing:.06em;cursor:pointer;text-decoration:none;box-shadow:0 0 0 2px var(--bg),0 0 20px rgba(225,29,46,.55)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink);box-shadow:0 0 0 2px var(--bg),0 0 20px rgba(31,107,255,.5)}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.btns .btn{min-width:210px;text-align:center}
+@media (max-width:520px){.btns{flex-direction:column;align-items:center}.btns .btn{width:100%;max-width:340px}}
+section{padding:36px 0}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:8px}
+.lead{color:var(--mute);margin-bottom:24px;max-width:640px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--soft);box-shadow:0 0 22px rgba(31,107,255,.08)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mute);font-size:14px}
+.cta{text-align:center;background:var(--soft);border:1px solid var(--line);color:#fff;border-radius:20px;padding:40px 20px;box-shadow:0 0 36px rgba(225,29,46,.18),0 0 60px rgba(31,107,255,.12)}
+.cta h2{color:#fff}.cta p{color:#c9ccd6;margin:0 auto 20px}
+.cat{margin-bottom:34px}
+.cat h2{font-size:clamp(22px,4.4vw,30px)}
+.tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.tile{aspect-ratio:16/10;border:1px dashed #b9bdcb;border-radius:12px;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--mute);font-size:13px;gap:4px;text-align:center;padding:8px}
+.tile b{font-size:22px;color:var(--blue);text-shadow:0 0 10px rgba(31,107,255,.35)}
+.form{max-width:620px;margin:0 auto}
+.form h1{font-size:clamp(28px,6vw,42px);margin:36px 0 6px;text-align:center}
+.form .lead{text-align:center;margin-inline:auto}
+label{display:block;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:16px 0 6px}
+input,select,textarea{width:100%;border:1px solid #2a2e40;border-radius:10px;padding:13px 14px;font:16px Inter,sans-serif;background:var(--soft);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(31,107,255,.18)}
+.form .btn{width:100%;margin-top:24px}
+.note{font-size:12.5px;color:var(--mute);text-align:center;margin-top:12px}
+.contact{text-align:center;padding:40px 0 16px}
+.contact h1{font-size:clamp(28px,6vw,44px);margin-bottom:8px}
+footer{text-align:center;color:var(--mute);font-size:12.5px;padding:24px 5% 36px;border-top:1px solid var(--line)}
+.edit{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px;background:#fff}
+.edit-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.edit-h h3{font-size:20px}
+.price{font:600 13px Inter,sans-serif;color:var(--red);text-shadow:0 0 10px rgba(225,29,46,.3)}
+.vt{position:relative;aspect-ratio:16/10;border-radius:12px;background:var(--ink);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.vt video{width:100%;height:100%;object-fit:cover}
+.vt a{color:#fff;text-decoration:none;text-align:center;font-size:13px;padding:10px;display:flex;flex-direction:column;gap:4px;align-items:center}
+.vt a b{font-size:26px;color:#fff;text-shadow:0 0 12px rgba(31,107,255,.9)}
+.vt .x{position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer;font-size:15px;line-height:1}
+.addbtn{background:none;border:1px dashed var(--blue);color:var(--blue);border-radius:999px;padding:8px 16px;font:600 13px Inter,sans-serif;cursor:pointer;margin-top:12px}
+.addbox{display:none;margin-top:12px;padding:14px;background:var(--soft);border-radius:12px}
+.addbox.on{display:block}
+.addbox label{margin:10px 0 4px}.addbox label:first-child{margin-top:0}
+.addbox .btn{width:auto;margin-top:14px;padding:10px 22px}
+.small{font-size:12px;color:var(--mute);margin-top:8px}
+.vgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:32px}
+.vid{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 0 24px rgba(31,107,255,.22)}
+.vid video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo glow-r">PRIYANSHU VISUALS</div>
+  <nav>
+    <button data-v="home">Home</button>
+    <button data-v="booking">Book a Shoot</button>
+    <button data-v="portfolio">Portfolio</button>
+    <button data-v="contact">Contact</button>
+  </nav>
+</header>
+
+<main>
+<div class="view" id="v-home">
+  <div class="hero">
+    <div class="eyebrow">Photography &amp; Video Production</div>
+    <h1>Stories That <span class="glow-r">Sell</span>.<br>Moments That <span class="glow-b">Stay</span>.</h1>
+    <p>Cinematic photos and videos for car deliveries, birthday parties, shop ads and business promotions.</p>
+    <div class="btns">
+      <button class="btn" data-go="booking">Book a Shoot</button>
+      <button class="btn alt" data-go="portfolio">Explore Portfolio</button>
+    </div>
+  </div>
+  <section>
+    <h2 class="glow-b">What We Shoot</h2>
+    <p class="lead">Professional coverage for personal celebrations and growing businesses.</p>
+    <div class="grid">
+      <div class="card"><h3>Car Delivery Shoots</h3><p>Reels and photos of the big handover moment, ready to share.</p></div>
+      <div class="card"><h3>Birthday Party Shoots</h3><p>Candid photos and video that keep every smile and surprise.</p></div>
+      <div class="card"><h3>Shop Ad Shoots</h3><p>Clean, eye-catching photos and video ads for your store.</p></div>
+      <div class="card"><h3>Shop Promotion Videos</h3><p>Short promotional videos that bring customers through the door.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2 class="glow-r">Video Editing</h2>
+    <p class="lead">Every kind of edit, from reels to wedding films. Send your footage and we handle the rest.</p>
+    <div class="grid" id="homeEdits"></div>
+  </section>
+  <section>
+    <div class="cta">
+      <h2>Ready to shoot?</h2>
+      <p>Tell us what you need and we will get back to you.</p>
+      <button class="btn" data-go="booking">Book a Shoot</button>
+    </div>
+  </section>
+</div>
+
+<div class="view" id="v-booking">
+  <form class="form" id="f">
+    <h1>Book a <span class="glow-r">Shoot</span></h1>
+    <p class="lead">Share your details. They are sent to our studio by email.</p>
+    <label for="n">Full name</label><input id="n" autocomplete="name" required>
+    <label for="p">Phone number</label><input id="p" type="tel" autocomplete="tel" placeholder="Include country code" required>
+    <label for="e">Email address</label><input id="e" type="email" autocomplete="email" required>
+    <label for="a">Address</label><textarea id="a" rows="3" autocomplete="street-address" required></textarea>
+    <label for="t">Type of shoot</label>
+    <select id="t"><optgroup label="Shoots"><option>Car Delivery Shoot &amp; Edit</option><option>Car Delivery Shoot</option><option>Birthday Party Shoot</option><option>Shop Ad Shoot</option><option>Shop Promotion Video</option></optgroup><optgroup label="Video Editing"><option>Birthday Edit</option><option>Wedding Film Edit</option><option>Product Ad or Commercial Edit</option><option>Travel Vlog Edit</option><option>Corporate Video Edit</option><option>Reel or Short-Form Edit</option><option>Cinematic Montage</option><option>Music Video Edit</option></optgroup><option>Other</option></select>
+    <label for="d">Shoot date and location (optional)</label><input id="d">
+    <button class="btn" type="submit">Submit Booking Request</button>
+    <p class="note">This opens your email app with your details ready. Press Send there to complete your request.</p>
+  </form>
+</div>
+
+<div class="view" id="v-portfolio">
+  <div class="contact">
+    <div class="eyebrow">Our work</div>
+    <h1><span class="glow-b">Portfolio</span></h1>
+  </div>
+  <div class="vgrid" id="vgrid"></div>
+  <section style="text-align:center"><button class="btn" data-go="booking">Book a Shoot</button></section>
+</div>
+
+<div class="view" id="v-contact">
+  <div class="contact">
+    <div class="eyebrow" id="thanks">Get in touch</div>
+    <h1>Let’s Create Something <span class="glow-r">Memorable</span></h1>
+    <p class="lead" style="margin:0 auto">Email us to discuss your shoot, date and requirements.</p>
+    <p style="margin:18px 0"><a class="glow-b" style="font:700 clamp(18px,5vw,28px) 'Playfair Display',Georgia,serif;text-decoration:none" href="mailto:priyanshushort40@gmail.com">priyanshushort40@gmail.com</a></p>
+  </div>
+  <section style="text-align:center"><button class="btn alt" data-go="portfolio">Explore Portfolio</button></section>
+</div>
+</main>
+
+<footer>© PRIYANSHU VISUALS · Photography &amp; Video Production</footer>
+
+<script>
+var VIEWS=['home','booking','portfolio','contact'];
+function show(v,fromSubmit){
+  if(VIEWS.indexOf(v)<0)v='home';
+  VIEWS.forEach(function(x){
+    document.getElementById('v-'+x).classList.toggle('on',x===v);
+    document.querySelector('nav [data-v="'+x+'"]').classList.toggle('on',x===v);
+  });
+  document.getElementById('thanks').textContent=fromSubmit?'Thank you. Your request is ready to send':'Get in touch';
+  window.scrollTo(0,0);
+  try{if(location.hash!=='#'+v)location.hash=v}catch(e){}
+}
+document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.v)})});
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.go)})});
+window.addEventListener('hashchange',function(){show(location.hash.slice(1))});
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var g=function(i){return document.getElementById(i).value.trim()};
+  var body='New booking request - PRIYANSHU VISUALS\n\nName: '+g('n')+'\nPhone: '+g('p')+'\nEmail: '+g('e')+'\nAddress: '+g('a')+'\nType of shoot: '+g('t')+'\nShoot date/location: '+(g('d')||'Not provided');
+  var a=document.createElement('a');
+  a.href='mailto:priyanshushort40@gmail.com?subject='+encodeURIComponent('New Booking Request - '+g('n'))+'&body='+encodeURIComponent(body);
+  document.body.appendChild(a);a.click();a.remove();
+  show('contact',true);
+});
+
+var EDITS=[['Car Delivery Shoot & Edit','Starts at ₹1,499'],['Birthday Edit','Starts at ₹600'],['Wedding Film Edit','Starts at ₹2,800'],['Product Ad or Commercial Edit','Custom quote'],['Travel Vlog Edit','Custom quote'],['Corporate Video Edit','Custom quote'],['Reel or Short-Form Edit','Custom quote'],['Cinematic Montage','Starts at ₹249'],['Music Video Edit','Custom quote']];
+var VIDEOS=['/_blob/b458243863136183854dfd3ba5e5db3d','/_blob/7a6e8a7b6eb3f65f6aa4a53261654e6b','/_blob/7c431b48a77136ba2798417f6803f83d','/_blob/23430650793e92dca2d5644b362c3532','/_blob/5e6aad833a7f9beb62a9473d4f352b58','/_blob/7e0a9792b215a154a5e3f16646c0917d','/_blob/1e4b5bc88f8898613fe32b1c98b5a342'];
+function el(t,c,h){var x=document.createElement(t);if(c)x.className=c;if(h!=null)x.textContent=h;return x}
+(function(){
+  var home=document.getElementById('homeEdits');
+  EDITS.forEach(function(d){
+    var c=el('div','card');c.appendChild(el('h3','',d[0]));c.appendChild(el('p','',d[1]));home.appendChild(c);
+  });
+  var g=document.getElementById('vgrid');
+  VIDEOS.forEach(function(u){
+    var w=el('div','vid'),v=document.createElement('video');
+    v.src=u+'#t=0.1';v.controls=true;v.playsInline=true;v.preload='metadata';
+    w.appendChild(v);g.appendChild(w);
+  });
+})();
+show(location.hash.slice(1)||'home');
+</script>
+</body>
+</html>
